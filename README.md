@@ -4,19 +4,13 @@
 
 ## Hey, I’m Ramika 👋
 
-I’m from Sri Lanka. I study computer science at IJSE and make electronic music as **Rammz**. I spend a lot of time in FL Studio, so it was probably inevitable that one of my first coding projects would be a drum machine.
-
-### A couple of things I’ve made
-
-🥁 **[Pocket Steps](https://pocket-steps-ramika.shapedreed2.chatgpt.site/)** is a little drum machine you can play in your browser. Try a kick on every beat and a clap on beats two and four. That’s already a house groove.
-
-🎧 **[My artist site](https://rammz-music.rammzz.chatgpt.site/)** is where I keep my releases together. My favourite detail is the waveform. You can drag it straight to the part of a track you want to hear.
+I’m from Sri Lanka. I study computer science at IJSE and make electronic music as **Rammz**.
 
 ### A few tracks I’ve worked on
 
-| [![ASTRAL cover](https://rammz-music.rammzz.chatgpt.site/assets/astral.jpg)](https://rammz-music.rammzz.chatgpt.site/tracks/astral.html) | [![Echo cover](https://rammz-music.rammzz.chatgpt.site/assets/echo.jpg)](https://rammz-music.rammzz.chatgpt.site/tracks/echo.html) | [![Open Your Eyes cover](https://rammz-music.rammzz.chatgpt.site/assets/open-your-eyes.jpg)](https://rammz-music.rammzz.chatgpt.site/tracks/open-your-eyes.html) |
+| [![ASTRAL cover](https://i.scdn.co/image/ab67616d0000b27345317810af96c81e05ba9322)](https://open.spotify.com/track/7q7nJuGnkVrcO6h0quLWIr) | [![Echo cover](https://i.scdn.co/image/ab67616d0000b273617fed7d94b7eb10d6f3667f)](https://open.spotify.com/track/7trIfA4ZMbHpEegJjYwovG) | [![Open Your Eyes cover](https://i.scdn.co/image/ab67616d0000b273dc352e3f675a3130be8e8f23)](https://open.spotify.com/track/6vwmKxFWss262pVvFVI9XW) |
 | :---: | :---: | :---: |
-| [**ASTRAL ↗**](https://rammz-music.rammzz.chatgpt.site/tracks/astral.html) | [**Echo ↗**](https://rammz-music.rammzz.chatgpt.site/tracks/echo.html) | [**Open Your Eyes ↗**](https://rammz-music.rammzz.chatgpt.site/tracks/open-your-eyes.html) |
+| [**ASTRAL ↗**](https://open.spotify.com/track/7q7nJuGnkVrcO6h0quLWIr) | [**Echo ↗**](https://open.spotify.com/track/7trIfA4ZMbHpEegJjYwovG) | [**Open Your Eyes ↗**](https://open.spotify.com/track/6vwmKxFWss262pVvFVI9XW) |
 | HXDES, Rammz & Phonk King | Lynhare & Rammz | Ediz, Rammz & GIAXO |
 
 [More music on Spotify ↗](https://open.spotify.com/artist/0qlXZNvH0snHvMYE2XkuCw)
