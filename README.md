@@ -71,13 +71,5 @@ I also produce electronic music as **Rammz**.
 ---
 
 <div align="center">
-
-### one last thing...
-
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" width="260" alt="Definitely not a suspicious video thumbnail" /></a>
-
-<sub>Click the image. You know you want to. 😈</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,50:6D28D9,100:080B18&height=100&section=footer" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DB2777,50:6D28D9,100:080B18&height=100&section=footer" />
 </div>
